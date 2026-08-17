@@ -1,0 +1,111 @@
+import Link from "next/link";
+import { siteConfig } from "@/data/siteConfig";
+import { ArrowUpRight, Instagram, Youtube, Video, MessageSquare } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="bg-[#070707] border-t border-white/10 text-[#A5A29D] pt-20 pb-12">
+      <div className="max-w-7xl mx-auto px-6 md:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+          
+          {/* Brand Info */}
+          <div className="md:col-span-5 space-y-6">
+            <Link href="/" className="inline-block text-2xl font-serif-heading text-[#F5F3EF] tracking-tight hover:text-[#C8A96B] transition-colors">
+              {siteConfig.name}
+            </Link>
+            <p className="text-sm leading-relaxed max-w-sm text-[#A5A29D]">
+              {siteConfig.subtagline}
+            </p>
+            <div className="flex items-center space-x-4 pt-2">
+              <a
+                href={siteConfig.socials.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+              <a
+                href={siteConfig.socials.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
+              >
+                <Youtube className="w-4 h-4" />
+              </a>
+              <a
+                href={siteConfig.socials.vimeo}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Vimeo"
+                className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
+              >
+                <Video className="w-4 h-4" />
+              </a>
+              <a
+                href={siteConfig.socials.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
+              >
+                <MessageSquare className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+
+          {/* Navigation Links */}
+          <div className="md:col-span-3 space-y-4">
+            <h3 className="text-xs uppercase tracking-widest font-semibold text-[#F5F3EF]">Navigation</h3>
+            <ul className="space-y-2.5 text-sm">
+              <li>
+                <Link href="/" className="hover:text-[#F5F3EF] transition-colors">Home</Link>
+              </li>
+              <li>
+                <Link href="/about" className="hover:text-[#F5F3EF] transition-colors">About</Link>
+              </li>
+              <li>
+                <Link href="/projects" className="hover:text-[#F5F3EF] transition-colors">Projects</Link>
+              </li>
+              <li>
+                <Link href="/services" className="hover:text-[#F5F3EF] transition-colors">Services</Link>
+              </li>
+              <li>
+                <Link href="/blog" className="hover:text-[#F5F3EF] transition-colors">Blog</Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-[#F5F3EF] transition-colors">Contact</Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact Direct */}
+          <div className="md:col-span-4 space-y-4">
+            <h3 className="text-xs uppercase tracking-widest font-semibold text-[#F5F3EF]">Get in Touch</h3>
+            <p className="text-sm text-[#A5A29D]">
+              Available for wedding films, commercial edits, reels, and remote post-production projects worldwide.
+            </p>
+            <div className="pt-2">
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="inline-flex items-center space-x-2 text-sm text-[#C8A96B] hover:text-[#D8B97B] font-medium transition-colors"
+              >
+                <span>{siteConfig.email}</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-[#A5A29D]">
+          <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
+          <p className="mt-4 sm:mt-0">Cinematic Video Editing & Post-Production Studio</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

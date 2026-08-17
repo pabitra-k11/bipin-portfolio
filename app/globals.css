@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0A0A0A;
+    --bg-secondary: #111111;
+    --bg-card: #161616;
+    --text-primary: #F5F3EF;
+    --text-muted: #A5A29D;
+    --accent-gold: #C8A96B;
+    --accent-gold-hover: #D8B97B;
+    --border-subtle: rgba(255, 255, 255, 0.10);
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+
+  /* Custom Selection */
+  ::selection {
+    background-color: rgba(200, 169, 107, 0.3);
+    color: #F5F3EF;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0A0A0A;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C8A96B;
+  }
+}
+
+@theme {
+  --color-primary: #0A0A0A;
+  --color-secondary: #111111;
+  --color-card: #161616;
+  --color-text-main: #F5F3EF;
+  --color-text-muted: #A5A29D;
+  --color-gold: #C8A96B;
+  --color-gold-hover: #D8B97B;
+  --color-border-subtle: rgba(255, 255, 255, 0.10);
+
+  --font-serif: var(--font-serif), "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-body), "Inter", "Manrope", sans-serif;
+}
+
+/* Custom Utilities */
+.font-serif-heading {
+  font-family: var(--font-serif), "Cormorant Garamond", "Playfair Display", Georgia, serif;
+}
+
+.text-gold {
+  color: #C8A96B;
+}
+
+.bg-gold {
+  background-color: #C8A96B;
+}
+
+.border-gold {
+  border-color: rgba(200, 169, 107, 0.3);
+}
+
+.hover-gold:hover {
+  color: #C8A96B;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5F3EF 0%, #C8A96B 50%, #E6D7B8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-glow {
+  box-shadow: 0 0 30px rgba(200, 169, 107, 0.15);
+}
+
+/* Glassmorphism subtle */
+.glass-nav {
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-card {
+  background: rgba(22, 22, 22, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card:hover {
+  border-color: rgba(200, 169, 107, 0.25);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+/* Hide cursor default on desktop when custom cursor active */
+@media (min-width: 1024px) {
+  .has-custom-cursor,
+  .has-custom-cursor * {
+    cursor: none !important;
+  }
+}
