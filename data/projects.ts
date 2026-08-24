@@ -38,9 +38,9 @@ export const projects: Project[] = [
     overview: "Set against the backdrop of Udaipur’s historic palaces, this film captures the raw intimacy and grand celebrations of Aarav and Meera. The edit weaves together candid speeches, quiet tears during the vows, and the energetic celebration under golden sunsets.",
     process: "We sorted over 14 hours of multi-camera 4K raw footage down to a seamless 4.5-minute narrative reel. Custom soundscapes were layered to blend instrumental strings with acoustic ambient audio from the ceremony.",
     credits: [
-      { role: "Editor & Sound Designer", name: "[YOUR NAME]" },
+      { role: "Editor & Sound Designer", name: "Bipin" },
       { role: "Cinematographer", name: "Studio Luxe Films" },
-      { role: "Colorist", name: "[YOUR NAME]" },
+      { role: "Colorist", name: "Bipin" },
       { role: "Music Composition", name: "Custom Licensed Track" }
     ],
     gallery: [
@@ -72,9 +72,9 @@ export const projects: Project[] = [
     overview: "A coastal destination wedding celebration in Goa filled with sea breeze, acoustic melodies, and heartfelt laughter. Focus was given to skin tone fidelity under bright beach lighting.",
     process: "Utilized dynamic speed ramping and custom audio transitions to mirror the rising energy from sunset vows to the late-night beach party.",
     credits: [
-      { role: "Editor", name: "[YOUR NAME]" },
+      { role: "Editor", name: "Bipin" },
       { role: "Lead Shooter", name: "Coastline Media" },
-      { role: "Color Grading", name: "[YOUR NAME]" }
+      { role: "Color Grading", name: "Bipin" }
     ],
     gallery: [
       "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop",
@@ -103,7 +103,7 @@ export const projects: Project[] = [
     overview: "Filmed in the quiet pine forests of Shimla, this edit emphasizes quiet atmosphere, ambient rain sounds, and subtle voiceover narrative.",
     process: "Built around a letter read aloud by the couple, synchronized with slow-motion 60fps drone shots and intimate close-ups.",
     credits: [
-      { role: "Editor & Sound Mix", name: "[YOUR NAME]" },
+      { role: "Editor & Sound Mix", name: "Bipin" },
       { role: "Cinematographer", name: "Alpine Visuals" }
     ],
     gallery: [
@@ -131,7 +131,7 @@ export const projects: Project[] = [
     overview: "A commercial brand reel designed to stop scrolling on Instagram and TikTok while highlighting urban streetwear.",
     process: "Edited to exact musical beats with sub-frame precision. Motion graphic titles were added to match neon lighting.",
     credits: [
-      { role: "Editor & Motion Graphics", name: "[YOUR NAME]" },
+      { role: "Editor & Motion Graphics", name: "Bipin" },
       { role: "Director", name: "Urban Lens Studio" }
     ],
     gallery: [
@@ -159,7 +159,7 @@ export const projects: Project[] = [
     overview: "Capturing the pulse of 15,000 festival goers over 3 nights. Synced with electronic tracks and live DJ audio cues.",
     process: "Extensive multi-cam sync of 6 operator feeds. Applied vibrant punchy contrast and glowing light leaks.",
     credits: [
-      { role: "Editor & Lead Cutter", name: "[YOUR NAME]" }
+      { role: "Editor & Lead Cutter", name: "Bipin" }
     ],
     gallery: [
       "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=1200&auto=format&fit=crop"
@@ -186,7 +186,7 @@ export const projects: Project[] = [
     overview: "A narrative short film centered around non-verbal storytelling, subtle ambient noise, and moody Film-Look color science.",
     process: "Created custom 35mm film grain emulations and hand-crafted Foley sound effects for natural forest immersion.",
     credits: [
-      { role: "Lead Editor & Sound Designer", name: "[YOUR NAME]" },
+      { role: "Lead Editor & Sound Designer", name: "Bipin" },
       { role: "Director", name: "Kabir Sharma" }
     ],
     gallery: [
@@ -214,7 +214,7 @@ export const projects: Project[] = [
     overview: "Crafted specifically for mobile attention retention, featuring dynamic captions, sfx transitions, and hook-based opening frames.",
     process: "Used heat-map pacing to ensure key message points land within the first 3 seconds.",
     credits: [
-      { role: "Short Form Editor", name: "[YOUR NAME]" }
+      { role: "Short Form Editor", name: "Bipin" }
     ],
     gallery: [
       "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&auto=format&fit=crop"

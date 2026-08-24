@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/data/siteConfig";
-import { ArrowUpRight, Instagram, Youtube, Video, MessageSquare } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { Instagram, Youtube, Vimeo, WhatsApp } from "@/components/SocialIcons";
 
 export function Footer() {
   return (
@@ -42,7 +43,7 @@ export function Footer() {
                 aria-label="Vimeo"
                 className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
               >
-                <Video className="w-4 h-4" />
+                <Vimeo className="w-4 h-4" />
               </a>
               <a
                 href={siteConfig.socials.whatsapp}
@@ -51,7 +52,7 @@ export function Footer() {
                 aria-label="WhatsApp"
                 className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
               >
-                <MessageSquare className="w-4 h-4" />
+                <WhatsApp className="w-4 h-4" />
               </a>
             </div>
           </div>

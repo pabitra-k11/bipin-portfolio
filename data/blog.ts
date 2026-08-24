@@ -21,7 +21,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     category: "Filmmaking",
     coverImage: "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop",
-    author: "[YOUR NAME]",
+    author: "Bipin",
     content: [
       "Many editors believe that achieving a cinematic wedding film requires $10,000 cinema cameras and anamorphic lenses. While high-end gear can capture crisp pixels, true cinematic quality stems from emotion, rhythm, and storytelling.",
       "### 1. Sound Is 50% of the Film",
@@ -43,7 +43,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "4 min read",
     category: "Short Form",
     coverImage: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&auto=format&fit=crop",
-    author: "[YOUR NAME]",
+    author: "Bipin",
     content: [
       "In the fast-moving world of Instagram Reels, TikTok, and YouTube Shorts, viewer retention is the key algorithm signal. Here are 5 practical editing techniques to keep viewers hooked till the final frame.",
       "### 1. The 3-Second Visual Hook",
@@ -67,7 +67,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "6 min read",
     category: "Audio Design",
     coverImage: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop",
-    author: "[YOUR NAME]",
+    author: "Bipin",
     content: [
       "Music is the emotional pulse of your video. A wrong track choice can make a romantic vow feel like a corporate commercial, while the right arrangement creates chills.",
       "### Matching the Energy Curve",
@@ -85,7 +85,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "7 min read",
     category: "Tutorial",
     coverImage: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop",
-    author: "[YOUR NAME]",
+    author: "Bipin",
     content: [
       "Color grading is where raw LOG footage comes alive. Here is a step-by-step breakdown to achieve organic, timeless skin tones.",
       "### 1. Correct Before You Creative Grade",
@@ -103,7 +103,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     category: "Strategy",
     coverImage: "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1200&auto=format&fit=crop",
-    author: "[YOUR NAME]",
+    author: "Bipin",
     content: [
       "Trendy audio and fast cuts will get views, but narrative arc is what builds connection. Even in a 30-second video, structure your edit with a setup, conflict/hook, and satisfying resolution."
     ]

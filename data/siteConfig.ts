@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "[YOUR NAME]",
+  name: "Bipin",
   role: "Video Editor & Wedding Filmmaker",
   tagline: "Stories worth remembering.",
   subtagline: "Cinematic wedding films, reels and visual stories crafted with emotion, rhythm and intention.",
-  email: "contact@example.com",
+  email: "contact@bipinportfolio.com",
   phone: "+91 98765 43210",
   whatsapp: "https://wa.me/919876543210",
   location: "Mumbai / Goa / Worldwide",
@@ -23,9 +23,9 @@ export const siteConfig = {
   ],
 
   seo: {
-    title: "[YOUR NAME] — Cinematic Video Editor & Wedding Filmmaker",
+    title: "Bipin — Cinematic Video Editor & Wedding Filmmaker",
     description: "Cinematic wedding films, reels and visual storytelling crafted with emotion, detail and intention.",
-    siteUrl: "https://yourportfolio.com",
+    siteUrl: "https://bipinportfolio.com",
     ogImage: "/images/og-image.jpg",
     keywords: [
       "Video Editor",

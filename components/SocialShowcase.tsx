@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { Play, Instagram, ArrowUpRight } from "lucide-react";
+import { Play, ArrowUpRight } from "lucide-react";
+import { Instagram } from "@/components/SocialIcons";
 import { siteConfig } from "@/data/siteConfig";
 import { VideoPlayerModal } from "./VideoPlayerModal";
 import { ScrollReveal } from "./ScrollReveal";
