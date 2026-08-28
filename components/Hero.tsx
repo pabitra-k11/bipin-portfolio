@@ -11,120 +11,111 @@ interface HeroProps {
 
 export function Hero({ onPlayReel }: HeroProps) {
   return (
-    <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden bg-[#0A0A0A] pt-20">
+    <section className="relative w-full min-h-screen flex flex-col items-center justify-center bg-[#FAF8F5] pt-28 pb-16 px-6 md:px-12 overflow-hidden">
       
-      {/* Background Video / Image Layer */}
-      <div className="absolute inset-0 z-0">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          poster="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920&auto=format&fit=crop"
-          className="w-full h-full object-cover scale-105 filter brightness-75 transition-all duration-1000"
-        >
-          <source
-            src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
-            type="video/mp4"
-          />
-        </video>
-
-        {/* Cinematic Vignette & Gradient Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/60 to-black/40" />
-        <div className="absolute inset-0 bg-radial-vignette opacity-80" />
-      </div>
-
-      {/* Hero Content */}
-      <div className="relative z-10 max-w-5xl mx-auto px-6 md:px-12 text-center flex flex-col items-center justify-center space-y-8">
+      {/* Main Classic Poster Container (inspired by Image 1) */}
+      <motion.div 
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1, ease: "easeOut" }}
+        className="w-full max-w-6xl bg-[#F6F3EC] border border-[#E5DFD3] rounded-3xl p-6 md:p-8 flex flex-col space-y-8 shadow-[0_15px_40px_-20px_rgba(0,0,0,0.06)] relative z-10"
+      >
         
-        {/* Eyebrow Badge */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-[#111111]/80 border border-[#C8A96B]/30 backdrop-blur-md"
-        >
-          <Sparkles className="w-3.5 h-3.5 text-[#C8A96B]" />
-          <span className="text-[11px] font-semibold tracking-widest uppercase text-[#C8A96B]">
-            VIDEO EDITOR • WEDDING FILMS • SHORT FORM
-          </span>
-        </motion.div>
-
-        {/* Main Heading */}
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.4 }}
-          className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-serif-heading text-[#F5F3EF] tracking-tight leading-[0.95] max-w-4xl"
-        >
-          Stories worth <br className="hidden sm:inline" />
-          <span className="gold-gradient-text italic font-serif">remembering.</span>
-        </motion.h1>
-
-        {/* Subtitle Copy */}
-        <motion.p
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          className="text-base sm:text-xl text-[#A5A29D] max-w-2xl font-light leading-relaxed"
-        >
-          {siteConfig.subtagline}
-        </motion.p>
-
-        {/* Action Buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.8 }}
-          className="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6 pt-4 w-full sm:w-auto"
-        >
-          <Link
-            href="/projects"
-            data-cursor="WORK"
-            className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#C8A96B] text-[#0A0A0A] font-semibold text-xs uppercase tracking-widest hover:bg-[#D8B97B] transition-all duration-300 shadow-xl hover:shadow-[#C8A96B]/20"
+        {/* Landscape Video Banner */}
+        <div className="relative w-full aspect-[21/9] rounded-2xl overflow-hidden bg-[#EAE5DA] border border-[#DDD9D0] group">
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
+            poster="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1920&auto=format&fit=crop"
+            className="w-full h-full object-cover filter brightness-[0.9] contrast-[1.05] transition-all duration-1000 group-hover:scale-[1.02]"
           >
-            View My Work
-          </Link>
-
-          <Link
-            href="/contact"
-            data-cursor="LET'S TALK"
-            className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#111111]/80 border border-white/20 text-[#F5F3EF] font-semibold text-xs uppercase tracking-widest hover:border-[#C8A96B] hover:text-[#C8A96B] backdrop-blur-md transition-all duration-300"
-          >
-            Let&apos;s Create Together
-          </Link>
-
+            <source
+              src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+              type="video/mp4"
+            />
+          </video>
+          
+          {/* Subtle color grading overlay */}
+          <div className="absolute inset-0 bg-[#B81D24]/5 mix-blend-color" />
+          
+          {/* Play Overlay */}
           {onPlayReel && (
             <button
               onClick={onPlayReel}
               data-cursor="PLAY"
-              className="inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-[#F5F3EF] hover:text-[#C8A96B] pt-2 sm:pt-0 transition-colors"
+              className="absolute inset-0 flex items-center justify-center bg-black/10 group-hover:bg-black/20 transition-colors"
             >
-              <div className="w-9 h-9 rounded-full bg-[#C8A96B]/20 border border-[#C8A96B]/50 flex items-center justify-center text-[#C8A96B]">
-                <Play className="w-3.5 h-3.5 fill-[#C8A96B]" />
+              <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#FAF8F5] border border-[#E5DFD3] flex items-center justify-center text-[#B81D24] shadow-2xl hover:scale-110 transition-transform duration-300">
+                <Play className="w-6 h-6 md:w-8 md:h-8 fill-[#B81D24] translate-x-0.5" />
               </div>
-              <span>Watch Reel</span>
             </button>
           )}
+
+          {/* Top Right Mini Button just like screenshot */}
+          <div className="absolute top-4 right-4 bg-[#FAF8F5]/90 backdrop-blur-sm border border-[#E5DFD3] rounded-full p-2.5 shadow-md flex items-center justify-center">
+            <Sparkles className="w-4 h-4 text-[#B81D24]" />
+          </div>
+        </div>
+
+        {/* Big Editorial Title Area (Image 1 style) */}
+        <div className="w-full flex flex-col space-y-4 pt-2">
+          {/* Huge Red Title */}
+          <h1 className="text-5xl sm:text-7xl md:text-[8rem] lg:text-[9.5rem] font-serif-heading font-bold text-[#B81D24] tracking-tight leading-[0.8] text-center w-full select-none uppercase">
+            PORT<span className="italic font-normal lowercase">folio</span>
+          </h1>
+
+          {/* Footer of the Poster Card */}
+          <div className="w-full flex flex-col sm:flex-row items-center justify-between pt-4 border-t border-[#DDD9D0] text-[10px] sm:text-xs uppercase tracking-widest text-[#66625B] font-semibold gap-2">
+            <div>
+              BY {siteConfig.name} • {siteConfig.role}
+            </div>
+            <div>
+              {siteConfig.location} • EST. 2018
+            </div>
+          </div>
+        </div>
+      </motion.div>
+
+      {/* Subtagline & Quick CTA Buttons below the card */}
+      <div className="w-full max-w-4xl mx-auto text-center mt-12 space-y-8 z-10">
+        <motion.p 
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="text-base sm:text-lg text-[#66625B] font-light leading-relaxed max-w-2xl mx-auto"
+        >
+          {siteConfig.subtagline}
+        </motion.p>
+
+        <motion.div 
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.5 }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+        >
+          <Link
+            href="/projects"
+            data-cursor="WORK"
+            className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#B81D24] text-white font-bold text-xs uppercase tracking-widest hover:bg-[#9C151B] transition-all duration-300 shadow-xl shadow-[#B81D24]/10 hover:shadow-[#B81D24]/20"
+          >
+            Explore Selected Work
+          </Link>
+          <Link
+            href="/contact"
+            data-cursor="LET'S TALK"
+            className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#FAF8F5] border border-[#DDD9D0] text-[#1C1C1C] font-bold text-xs uppercase tracking-widest hover:border-[#B81D24] hover:text-[#B81D24] transition-all duration-300"
+          >
+            Start a Project
+          </Link>
         </motion.div>
       </div>
 
       {/* Scroll Down Indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 1, delay: 1.2 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center space-y-2 pointer-events-none"
-      >
-        <span className="text-[10px] tracking-widest uppercase text-[#A5A29D]">Scroll to Explore</span>
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
-          className="p-1 rounded-full border border-white/20 text-[#C8A96B]"
-        >
-          <ArrowDown className="w-3.5 h-3.5" />
-        </motion.div>
-      </motion.div>
+      <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center space-y-1 pointer-events-none opacity-50">
+        <ArrowDown className="w-4 h-4 text-[#B81D24] animate-bounce" />
+      </div>
     </section>
   );
 }

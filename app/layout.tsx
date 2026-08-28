@@ -65,7 +65,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${cormorant.variable} ${inter.variable}`}>
-      <body className="bg-[#0A0A0A] text-[#F5F3EF] antialiased selection:bg-[#C8A96B]/30">
+      <body className="bg-[#FAF8F5] text-[#1C1C1C] antialiased selection:bg-[#B81D24]/10">
+        <div className="natural-shadow-overlay" />
         <CustomCursor />
         <Navbar />
         <main className="min-h-screen flex flex-col">{children}</main>

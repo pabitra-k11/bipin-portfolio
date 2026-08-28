@@ -88,12 +88,12 @@ export function ContactForm() {
 
       if (response.ok && data.success) {
         setStatus("success");
-        // Trigger celebratory confetti
+        // Trigger celebratory confetti in theme colors
         confetti({
           particleCount: 80,
           spread: 70,
           origin: { y: 0.6 },
-          colors: ["#C8A96B", "#F5F3EF", "#D8B97B"]
+          colors: ["#B81D24", "#FAF8F5", "#9C151B"]
         });
       } else {
         setStatus("error");
@@ -106,15 +106,15 @@ export function ContactForm() {
   };
 
   return (
-    <div className="w-full bg-[#111111] border border-white/10 p-8 sm:p-12 rounded-3xl shadow-2xl">
+    <div className="w-full bg-white border border-[#E5DFD3] p-8 sm:p-12 rounded-3xl shadow-md">
       {status === "success" ? (
         <div className="py-12 text-center space-y-6">
-          <div className="w-16 h-16 rounded-full bg-[#C8A96B]/20 text-[#C8A96B] flex items-center justify-center mx-auto border border-[#C8A96B]/50">
+          <div className="w-16 h-16 rounded-full bg-[#B81D24]/10 text-[#B81D24] flex items-center justify-center mx-auto border border-[#B81D24]/30">
             <CheckCircle2 className="w-8 h-8" />
           </div>
           <div className="space-y-2">
-            <h3 className="text-3xl font-serif-heading text-[#F5F3EF]">Thank you!</h3>
-            <p className="text-sm text-[#A5A29D] max-w-md mx-auto">
+            <h3 className="text-3xl font-serif-heading text-[#1C1C1C]">Thank you!</h3>
+            <p className="text-sm text-[#66625B] max-w-md mx-auto">
               Your message has been sent successfully. I&apos;ll get back to you as soon as possible.
             </p>
           </div>
@@ -131,7 +131,7 @@ export function ContactForm() {
                 honeypot: ""
               });
             }}
-            className="px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-[#161616] border border-white/10 text-[#F5F3EF] hover:border-[#C8A96B] hover:text-[#C8A96B] transition-colors"
+            className="px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-[#FAF8F5] border border-[#E5DFD3] text-[#1C1C1C] hover:border-[#B81D24] hover:text-[#B81D24] transition-colors"
           >
             Send Another Inquiry
           </button>
@@ -152,8 +152,8 @@ export function ContactForm() {
           {/* Name & Email Row */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="space-y-2">
-              <label htmlFor="name" className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">
-                Your Name <span className="text-[#C8A96B]">*</span>
+              <label htmlFor="name" className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">
+                Your Name <span className="text-[#B81D24]">*</span>
               </label>
               <input
                 id="name"
@@ -163,13 +163,13 @@ export function ContactForm() {
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="e.g. Meera Mehta"
-                className="w-full bg-[#161616] border border-white/10 rounded-xl px-4 py-3.5 text-sm text-[#F5F3EF] placeholder-[#A5A29D]/50 focus:outline-none focus:border-[#C8A96B] transition-colors"
+                className="w-full bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl px-4 py-3.5 text-sm text-[#1C1C1C] placeholder-[#66625B]/40 focus:outline-none focus:border-[#B81D24] transition-colors"
               />
             </div>
 
             <div className="space-y-2">
-              <label htmlFor="email" className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">
-                Email Address <span className="text-[#C8A96B]">*</span>
+              <label htmlFor="email" className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">
+                Email Address <span className="text-[#B81D24]">*</span>
               </label>
               <input
                 id="email"
@@ -179,7 +179,7 @@ export function ContactForm() {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="meera@example.com"
-                className="w-full bg-[#161616] border border-white/10 rounded-xl px-4 py-3.5 text-sm text-[#F5F3EF] placeholder-[#A5A29D]/50 focus:outline-none focus:border-[#C8A96B] transition-colors"
+                className="w-full bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl px-4 py-3.5 text-sm text-[#1C1C1C] placeholder-[#66625B]/40 focus:outline-none focus:border-[#B81D24] transition-colors"
               />
             </div>
           </div>
@@ -187,8 +187,8 @@ export function ContactForm() {
           {/* Phone & Project Type Row */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="space-y-2">
-              <label htmlFor="phone" className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">
-                Phone / WhatsApp <span className="text-[#A5A29D] font-normal">(Optional)</span>
+              <label htmlFor="phone" className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">
+                Phone / WhatsApp <span className="text-[#66625B] font-normal">(Optional)</span>
               </label>
               <input
                 id="phone"
@@ -197,23 +197,23 @@ export function ContactForm() {
                 value={formData.phone}
                 onChange={handleChange}
                 placeholder="+91 98765 43210"
-                className="w-full bg-[#161616] border border-white/10 rounded-xl px-4 py-3.5 text-sm text-[#F5F3EF] placeholder-[#A5A29D]/50 focus:outline-none focus:border-[#C8A96B] transition-colors"
+                className="w-full bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl px-4 py-3.5 text-sm text-[#1C1C1C] placeholder-[#66625B]/40 focus:outline-none focus:border-[#B81D24] transition-colors"
               />
             </div>
 
             <div className="space-y-2">
-              <label htmlFor="projectType" className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">
-                Project Type <span className="text-[#C8A96B]">*</span>
+              <label htmlFor="projectType" className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">
+                Project Type <span className="text-[#B81D24]">*</span>
               </label>
               <select
                 id="projectType"
                 name="projectType"
                 value={formData.projectType}
                 onChange={handleChange}
-                className="w-full bg-[#161616] border border-white/10 rounded-xl px-4 py-3.5 text-sm text-[#F5F3EF] focus:outline-none focus:border-[#C8A96B] transition-colors cursor-pointer"
+                className="w-full bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl px-4 py-3.5 text-sm text-[#1C1C1C] focus:outline-none focus:border-[#B81D24] transition-colors cursor-pointer"
               >
                 {projectTypes.map((type) => (
-                  <option key={type} value={type} className="bg-[#161616] text-[#F5F3EF]">
+                  <option key={type} value={type} className="bg-white text-[#1C1C1C]">
                     {type}
                   </option>
                 ))}
@@ -223,7 +223,7 @@ export function ContactForm() {
 
           {/* Budget Selection */}
           <div className="space-y-2">
-            <label htmlFor="budget" className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">
+            <label htmlFor="budget" className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">
               Estimated Budget Range
             </label>
             <select
@@ -231,10 +231,10 @@ export function ContactForm() {
               name="budget"
               value={formData.budget}
               onChange={handleChange}
-              className="w-full bg-[#161616] border border-white/10 rounded-xl px-4 py-3.5 text-sm text-[#F5F3EF] focus:outline-none focus:border-[#C8A96B] transition-colors cursor-pointer"
+              className="w-full bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl px-4 py-3.5 text-sm text-[#1C1C1C] focus:outline-none focus:border-[#B81D24] transition-colors cursor-pointer"
             >
               {budgetRanges.map((range) => (
-                <option key={range} value={range} className="bg-[#161616] text-[#F5F3EF]">
+                <option key={range} value={range} className="bg-white text-[#1C1C1C]">
                   {range}
                 </option>
               ))}
@@ -243,8 +243,8 @@ export function ContactForm() {
 
           {/* Details Textarea */}
           <div className="space-y-2">
-            <label htmlFor="details" className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">
-              Project Details & Story Vision <span className="text-[#C8A96B]">*</span>
+            <label htmlFor="details" className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">
+              Project Details & Story Vision <span className="text-[#B81D24]">*</span>
             </label>
             <textarea
               id="details"
@@ -254,14 +254,14 @@ export function ContactForm() {
               value={formData.details}
               onChange={handleChange}
               placeholder="Tell me about your event dates, footage format, music preferences, or vision..."
-              className="w-full bg-[#161616] border border-white/10 rounded-xl px-4 py-3.5 text-sm text-[#F5F3EF] placeholder-[#A5A29D]/50 focus:outline-none focus:border-[#C8A96B] transition-colors resize-y"
+              className="w-full bg-[#FAF8F5] border border-[#E5DFD3] rounded-xl px-4 py-3.5 text-sm text-[#1C1C1C] placeholder-[#66625B]/40 focus:outline-none focus:border-[#B81D24] transition-colors resize-y"
             />
           </div>
 
           {/* Error Alert */}
           {status === "error" && (
-            <div className="p-4 rounded-xl bg-red-900/20 border border-red-500/30 text-red-300 text-xs flex items-center space-x-3">
-              <AlertCircle className="w-5 h-5 flex-shrink-0 text-red-400" />
+            <div className="p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs flex items-center space-x-3">
+              <AlertCircle className="w-5 h-5 flex-shrink-0 text-red-600" />
               <span>{errorMessage}</span>
             </div>
           )}
@@ -271,11 +271,11 @@ export function ContactForm() {
             type="submit"
             disabled={status === "submitting"}
             data-cursor="SEND"
-            className="w-full py-4 px-8 rounded-full bg-[#C8A96B] text-[#0A0A0A] font-bold text-xs uppercase tracking-widest hover:bg-[#D8B97B] disabled:opacity-50 transition-all duration-300 shadow-xl flex items-center justify-center space-x-2"
+            className="w-full py-4 px-8 rounded-full bg-[#B81D24] text-white font-bold text-xs uppercase tracking-widest hover:bg-[#9C151B] disabled:opacity-50 transition-all duration-300 shadow-sm flex items-center justify-center space-x-2"
           >
             {status === "submitting" ? (
               <>
-                <Loader2 className="w-4 h-4 animate-spin text-[#0A0A0A]" />
+                <Loader2 className="w-4 h-4 animate-spin text-white" />
                 <span>Sending...</span>
               </>
             ) : (

@@ -37,8 +37,8 @@ export function ProjectGrid({ limit, showFilters = true }: ProjectGridProps) {
                 onClick={() => setSelectedCategory(cat)}
                 className={`relative px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 ${
                   isActive
-                    ? "bg-[#C8A96B] text-[#0A0A0A] shadow-lg shadow-[#C8A96B]/20"
-                    : "bg-[#111111] text-[#A5A29D] border border-white/10 hover:border-white/20 hover:text-[#F5F3EF]"
+                    ? "bg-[#B81D24] text-white shadow-md shadow-[#B81D24]/10"
+                    : "bg-white text-[#66625B] border border-[#E5DFD3] hover:border-[#B81D24] hover:text-[#B81D24]"
                 }`}
               >
                 {cat}

@@ -54,17 +54,17 @@ export default function AboutPage() {
   return (
     <div className="w-full pt-32">
       {/* Hero Header */}
-      <section className="pb-20 border-b border-white/10">
+      <section className="pb-20 border-b border-[#E5DFD3]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <ScrollReveal className="max-w-4xl space-y-6">
-            <span className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">
+            <span className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">
               Creative Philosophy & Background
             </span>
-            <h1 className="text-5xl sm:text-7xl md:text-8xl font-serif-heading text-[#F5F3EF] tracking-tight leading-[0.95]">
+            <h1 className="text-5xl sm:text-7xl md:text-8xl font-serif-heading text-[#1C1C1C] tracking-tight leading-[0.95]">
               More Than Editing. <br />
-              <span className="gold-gradient-text italic font-serif">It&apos;s Storytelling.</span>
+              <span className="text-[#B81D24] italic font-serif">It&apos;s Storytelling.</span>
             </h1>
-            <p className="text-lg md:text-xl text-[#A5A29D] font-light max-w-2xl leading-relaxed">
+            <p className="text-lg md:text-xl text-[#66625B] font-light max-w-2xl leading-relaxed">
               I transform raw footage into emotional visual experiences. From royal destination weddings to high-retention social media reels.
             </p>
           </ScrollReveal>
@@ -72,13 +72,13 @@ export default function AboutPage() {
       </section>
 
       {/* Main Philosophy & BTS Section */}
-      <section className="py-24 bg-[#0A0A0A]">
+      <section className="py-24 bg-[#FAF8F5]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
             
             {/* Left Image Stack */}
             <ScrollReveal direction="left" className="lg:col-span-6 space-y-6">
-              <div className="relative aspect-[4/3] w-full rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+              <div className="relative aspect-[4/3] w-full rounded-3xl overflow-hidden border border-[#E5DFD3] shadow-md">
                 <Image
                   src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1200&auto=format&fit=crop"
                   alt="Post-production suite timeline"
@@ -89,7 +89,7 @@ export default function AboutPage() {
               </div>
 
               <div className="grid grid-cols-2 gap-6">
-                <div className="relative aspect-square w-full rounded-2xl overflow-hidden border border-white/10">
+                <div className="relative aspect-square w-full rounded-2xl overflow-hidden border border-[#E5DFD3]">
                   <Image
                     src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600&auto=format&fit=crop"
                     alt="Behind the scenes filming"
@@ -98,7 +98,7 @@ export default function AboutPage() {
                     className="object-cover"
                   />
                 </div>
-                <div className="relative aspect-square w-full rounded-2xl overflow-hidden border border-white/10">
+                <div className="relative aspect-square w-full rounded-2xl overflow-hidden border border-[#E5DFD3]">
                   <Image
                     src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=600&auto=format&fit=crop"
                     alt="Color grading console"
@@ -113,15 +113,15 @@ export default function AboutPage() {
             {/* Right Story Copy */}
             <ScrollReveal direction="right" className="lg:col-span-6 space-y-8">
               <div className="space-y-4">
-                <span className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">
+                <span className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">
                   My Story
                 </span>
-                <h2 className="text-3xl md:text-5xl font-serif-heading text-[#F5F3EF]">
+                <h2 className="text-3xl md:text-5xl font-serif-heading text-[#1C1C1C]">
                   Crafting cinematic rhythm frame by frame.
                 </h2>
               </div>
 
-              <div className="space-y-4 text-sm md:text-base text-[#A5A29D] font-light leading-relaxed">
+              <div className="space-y-4 text-sm md:text-base text-[#66625B] font-light leading-relaxed">
                 <p>
                   I started my journey with a deep passion for cinema and sound. Over the past 8+ years, I&apos;ve edited over 150+ films ranging from intimate royal wedding celebrations in Rajasthan to fast-paced viral reels viewed by millions on Instagram.
                 </p>
@@ -134,11 +134,11 @@ export default function AboutPage() {
               </div>
 
               {/* Stats Bar */}
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-[#E5DFD3]">
                 {siteConfig.stats.map((stat) => (
                   <div key={stat.label}>
-                    <p className="text-2xl font-serif-heading font-bold text-[#C8A96B]">{stat.value}</p>
-                    <p className="text-[11px] text-[#A5A29D]">{stat.label}</p>
+                    <p className="text-2xl font-serif-heading font-bold text-[#B81D24]">{stat.value}</p>
+                    <p className="text-[11px] text-[#66625B]">{stat.label}</p>
                   </div>
                 ))}
               </div>
@@ -149,16 +149,16 @@ export default function AboutPage() {
       </section>
 
       {/* Why Work With Me Section */}
-      <section className="py-24 bg-[#111111] border-t border-white/10">
+      <section className="py-24 bg-[#F3EFE6] border-t border-[#E5DFD3]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <ScrollReveal className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">
+            <span className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">
               The Advantage
             </span>
-            <h2 className="text-4xl md:text-6xl font-serif-heading text-[#F5F3EF]">
+            <h2 className="text-4xl md:text-6xl font-serif-heading text-[#1C1C1C]">
               Why Work With Me?
             </h2>
-            <p className="text-sm text-[#A5A29D] font-light">
+            <p className="text-sm text-[#66625B] font-light">
               Here is what sets my post-production workflow apart for clients worldwide.
             </p>
           </ScrollReveal>
@@ -166,12 +166,12 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {whyChooseMe.map((item, idx) => (
               <ScrollReveal key={item.title} delay={idx * 0.1}>
-                <div className="bg-[#161616] border border-white/10 hover:border-[#C8A96B]/50 p-8 rounded-2xl h-full space-y-4 transition-all duration-300">
-                  <div className="w-10 h-10 rounded-full bg-[#111111] border border-white/10 flex items-center justify-center text-[#C8A96B]">
+                <div className="bg-white border border-[#E5DFD3] hover:border-[#B81D24]/50 p-8 rounded-2xl h-full space-y-4 transition-all duration-300 shadow-sm">
+                  <div className="w-10 h-10 rounded-full bg-[#FAF8F5] border border-[#E5DFD3] flex items-center justify-center text-[#B81D24]">
                     <CheckCircle2 className="w-5 h-5" />
                   </div>
-                  <h3 className="text-xl font-serif-heading text-[#F5F3EF]">{item.title}</h3>
-                  <p className="text-xs text-[#A5A29D] font-light leading-relaxed">{item.description}</p>
+                  <h3 className="text-xl font-serif-heading text-[#1C1C1C]">{item.title}</h3>
+                  <p className="text-xs text-[#66625B] font-light leading-relaxed">{item.description}</p>
                 </div>
               </ScrollReveal>
             ))}
@@ -180,16 +180,16 @@ export default function AboutPage() {
       </section>
 
       {/* Software & Tools Section */}
-      <section className="py-24 bg-[#0A0A0A] border-t border-white/10">
+      <section className="py-24 bg-[#FAF8F5] border-t border-[#E5DFD3]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <ScrollReveal className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">
+            <span className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">
               Professional Suite
             </span>
-            <h2 className="text-4xl md:text-6xl font-serif-heading text-[#F5F3EF]">
+            <h2 className="text-4xl md:text-6xl font-serif-heading text-[#1C1C1C]">
               Software & Hardware Tools
             </h2>
-            <p className="text-sm text-[#A5A29D] font-light">
+            <p className="text-sm text-[#66625B] font-light">
               Powered by industry-standard post-production technology for pristine 4K color, audio, and motion.
             </p>
           </ScrollReveal>
@@ -197,13 +197,13 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {tools.map((tool, idx) => (
               <ScrollReveal key={tool.name} delay={idx * 0.1}>
-                <div className="flex items-center space-x-4 bg-[#111111] border border-white/10 p-6 rounded-2xl">
-                  <div className="w-12 h-12 rounded-xl bg-[#161616] border border-white/10 flex items-center justify-center text-[#C8A96B]">
+                <div className="flex items-center space-x-4 bg-white border border-[#E5DFD3] p-6 rounded-2xl shadow-sm">
+                  <div className="w-12 h-12 rounded-xl bg-[#FAF8F5] border border-[#E5DFD3] flex items-center justify-center text-[#B81D24]">
                     <Cpu className="w-6 h-6" />
                   </div>
                   <div>
-                    <h3 className="text-base font-semibold text-[#F5F3EF]">{tool.name}</h3>
-                    <p className="text-xs text-[#A5A29D]">{tool.category}</p>
+                    <h3 className="text-base font-semibold text-[#1C1C1C]">{tool.name}</h3>
+                    <p className="text-xs text-[#66625B]">{tool.category}</p>
                   </div>
                 </div>
               </ScrollReveal>

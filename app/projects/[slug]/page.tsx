@@ -43,7 +43,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-6">
         <Link
           href="/projects"
-          className="inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-[#A5A29D] hover:text-[#C8A96B] transition-colors"
+          className="inline-flex items-center space-x-2 text-xs uppercase tracking-widest text-[#66625B] hover:text-[#B81D24] transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to All Projects</span>
@@ -52,7 +52,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
 
       {/* Hero Media Player Section */}
       <section className="max-w-7xl mx-auto px-6 md:px-12 pb-16">
-        <div className="relative aspect-video w-full rounded-3xl overflow-hidden bg-[#111111] border border-white/10 shadow-2xl">
+        <div className="relative aspect-video w-full rounded-3xl overflow-hidden bg-[#E5DFD3] border border-[#E5DFD3] shadow-md">
           <video
             src={project.videoUrl}
             poster={project.thumbnail}
@@ -63,79 +63,79 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
       </section>
 
       {/* Project Info Header */}
-      <section className="max-w-7xl mx-auto px-6 md:px-12 pb-20 border-b border-white/10">
+      <section className="max-w-7xl mx-auto px-6 md:px-12 pb-20 border-b border-[#E5DFD3]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
           
           {/* Main Title & Overview */}
           <div className="lg:col-span-8 space-y-6">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest font-semibold bg-[#161616] border border-[#C8A96B]/40 text-[#C8A96B]">
+              <span className="px-3 py-1 rounded-full text-[10px] uppercase tracking-widest font-semibold bg-[#FAF8F5] border border-[#B81D24]/40 text-[#B81D24]">
                 {project.category}
               </span>
-              <span className="text-xs text-[#A5A29D]">{project.subtitle}</span>
+              <span className="text-xs text-[#66625B]">{project.subtitle}</span>
             </div>
 
-            <h1 className="text-4xl sm:text-6xl font-serif-heading text-[#F5F3EF] tracking-tight">
+            <h1 className="text-4xl sm:text-6xl font-serif-heading text-[#1C1C1C] tracking-tight">
               {project.title}
             </h1>
 
-            <p className="text-base sm:text-lg text-[#A5A29D] font-light leading-relaxed">
+            <p className="text-base sm:text-lg text-[#66625B] font-light leading-relaxed">
               {project.overview}
             </p>
 
             <div className="pt-6 space-y-3">
-              <h3 className="text-xs uppercase tracking-widest text-[#F5F3EF] font-semibold">Editing Approach & Process</h3>
-              <p className="text-sm text-[#A5A29D] font-light leading-relaxed">
+              <h3 className="text-xs uppercase tracking-widest text-[#1C1C1C] font-semibold">Editing Approach & Process</h3>
+              <p className="text-sm text-[#66625B] font-light leading-relaxed">
                 {project.process}
               </p>
             </div>
           </div>
 
           {/* Metadata Sidebar */}
-          <div className="lg:col-span-4 bg-[#111111] border border-white/10 p-8 rounded-2xl space-y-6 h-fit">
-            <h3 className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">Project Details</h3>
+          <div className="lg:col-span-4 bg-white border border-[#E5DFD3] p-8 rounded-2xl space-y-6 h-fit shadow-sm">
+            <h3 className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">Project Details</h3>
 
             <div className="space-y-4 text-xs">
-              <div className="flex items-center justify-between border-b border-white/5 pb-3">
-                <span className="text-[#A5A29D] flex items-center space-x-2">
-                  <User className="w-3.5 h-3.5 text-[#C8A96B]" />
+              <div className="flex items-center justify-between border-b border-[#E5DFD3] pb-3">
+                <span className="text-[#66625B] flex items-center space-x-2">
+                  <User className="w-3.5 h-3.5 text-[#B81D24]" />
                   <span>Client</span>
                 </span>
-                <span className="text-[#F5F3EF] font-semibold">{project.client}</span>
+                <span className="text-[#1C1C1C] font-semibold">{project.client}</span>
               </div>
 
-              <div className="flex items-center justify-between border-b border-white/5 pb-3">
-                <span className="text-[#A5A29D] flex items-center space-x-2">
-                  <MapPin className="w-3.5 h-3.5 text-[#C8A96B]" />
+              <div className="flex items-center justify-between border-b border-[#E5DFD3] pb-3">
+                <span className="text-[#66625B] flex items-center space-x-2">
+                  <MapPin className="w-3.5 h-3.5 text-[#B81D24]" />
                   <span>Location</span>
                 </span>
-                <span className="text-[#F5F3EF] font-semibold">{project.location}</span>
+                <span className="text-[#1C1C1C] font-semibold">{project.location}</span>
               </div>
 
-              <div className="flex items-center justify-between border-b border-white/5 pb-3">
-                <span className="text-[#A5A29D] flex items-center space-x-2">
-                  <Calendar className="w-3.5 h-3.5 text-[#C8A96B]" />
+              <div className="flex items-center justify-between border-b border-[#E5DFD3] pb-3">
+                <span className="text-[#66625B] flex items-center space-x-2">
+                  <Calendar className="w-3.5 h-3.5 text-[#B81D24]" />
                   <span>Year</span>
                 </span>
-                <span className="text-[#F5F3EF] font-semibold">{project.year}</span>
+                <span className="text-[#1C1C1C] font-semibold">{project.year}</span>
               </div>
 
               <div className="flex items-center justify-between pb-1">
-                <span className="text-[#A5A29D] flex items-center space-x-2">
-                  <Clock className="w-3.5 h-3.5 text-[#C8A96B]" />
+                <span className="text-[#66625B] flex items-center space-x-2">
+                  <Clock className="w-3.5 h-3.5 text-[#B81D24]" />
                   <span>Duration</span>
                 </span>
-                <span className="text-[#F5F3EF] font-semibold">{project.duration}</span>
+                <span className="text-[#1C1C1C] font-semibold">{project.duration}</span>
               </div>
             </div>
 
             {/* Deliverables List */}
-            <div className="pt-4 border-t border-white/10 space-y-2">
-              <span className="text-[11px] uppercase tracking-widest text-[#F5F3EF] font-semibold">Deliverables</span>
+            <div className="pt-4 border-t border-[#E5DFD3] space-y-2">
+              <span className="text-[11px] uppercase tracking-widest text-[#1C1C1C] font-semibold">Deliverables</span>
               <ul className="space-y-1.5">
                 {project.deliverables.map((d, i) => (
-                  <li key={i} className="text-xs text-[#A5A29D] flex items-center space-x-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#C8A96B]" />
+                  <li key={i} className="text-xs text-[#66625B] flex items-center space-x-2">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#B81D24]" />
                     <span>{d}</span>
                   </li>
                 ))}
@@ -147,14 +147,14 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
       </section>
 
       {/* Credits Section */}
-      <section className="py-16 max-w-7xl mx-auto px-6 md:px-12 border-b border-white/10">
+      <section className="py-16 max-w-7xl mx-auto px-6 md:px-12 border-b border-[#E5DFD3]">
         <ScrollReveal className="space-y-6">
-          <h3 className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">Creative Credits</h3>
+          <h3 className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">Creative Credits</h3>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
             {project.credits.map((c, i) => (
-              <div key={i} className="bg-[#111111] border border-white/10 p-4 rounded-xl">
-                <p className="text-[11px] text-[#A5A29D] uppercase tracking-wider">{c.role}</p>
-                <p className="text-sm font-semibold text-[#F5F3EF] mt-1">{c.name}</p>
+              <div key={i} className="bg-white border border-[#E5DFD3] p-4 rounded-xl shadow-sm">
+                <p className="text-[11px] text-[#66625B] uppercase tracking-wider">{c.role}</p>
+                <p className="text-sm font-semibold text-[#1C1C1C] mt-1">{c.name}</p>
               </div>
             ))}
           </div>
@@ -163,12 +163,12 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
 
       {/* Gallery Section */}
       {project.gallery && project.gallery.length > 0 && (
-        <section className="py-20 max-w-7xl mx-auto px-6 md:px-12 border-b border-white/10">
+        <section className="py-20 max-w-7xl mx-auto px-6 md:px-12 border-b border-[#E5DFD3]">
           <ScrollReveal className="space-y-8">
-            <h3 className="text-xs uppercase tracking-widest text-[#C8A96B] font-semibold">Stills & Frames</h3>
+            <h3 className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">Stills & Frames</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {project.gallery.map((img, i) => (
-                <div key={i} className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-white/10">
+                <div key={i} className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-[#E5DFD3]">
                   <Image
                     src={img}
                     alt={`${project.title} frame ${i + 1}`}
@@ -185,29 +185,29 @@ export default async function ProjectDetailPage({ params }: ProjectDetailProps) 
 
       {/* Previous / Next Project Navigation */}
       <section className="py-16 max-w-7xl mx-auto px-6 md:px-12">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-6 border-t border-white/10 pt-12">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-6 border-t border-[#E5DFD3] pt-12">
           {/* Previous */}
           <Link
             href={`/projects/${prevProject.slug}`}
-            className="group flex items-center space-x-4 p-4 rounded-2xl bg-[#111111] border border-white/10 hover:border-[#C8A96B]/50 transition-all w-full sm:w-auto"
+            className="group flex items-center space-x-4 p-4 rounded-2xl bg-white border border-[#E5DFD3] hover:border-[#B81D24]/50 transition-all w-full sm:w-auto shadow-sm"
           >
-            <ArrowLeft className="w-5 h-5 text-[#C8A96B] group-hover:-translate-x-1 transition-transform" />
+            <ArrowLeft className="w-5 h-5 text-[#B81D24] group-hover:-translate-x-1 transition-transform" />
             <div>
-              <span className="text-[10px] uppercase tracking-widest text-[#A5A29D]">Previous Project</span>
-              <p className="text-sm font-serif-heading text-[#F5F3EF] font-semibold">{prevProject.title}</p>
+              <span className="text-[10px] uppercase tracking-widest text-[#66625B]">Previous Project</span>
+              <p className="text-sm font-serif-heading text-[#1C1C1C] font-semibold">{prevProject.title}</p>
             </div>
           </Link>
 
           {/* Next */}
           <Link
             href={`/projects/${nextProject.slug}`}
-            className="group flex items-center space-x-4 p-4 rounded-2xl bg-[#111111] border border-white/10 hover:border-[#C8A96B]/50 transition-all w-full sm:w-auto text-right"
+            className="group flex items-center space-x-4 p-4 rounded-2xl bg-white border border-[#E5DFD3] hover:border-[#B81D24]/50 transition-all w-full sm:w-auto text-right shadow-sm"
           >
             <div>
-              <span className="text-[10px] uppercase tracking-widest text-[#A5A29D]">Next Project</span>
-              <p className="text-sm font-serif-heading text-[#F5F3EF] font-semibold">{nextProject.title}</p>
+              <span className="text-[10px] uppercase tracking-widest text-[#66625B]">Next Project</span>
+              <p className="text-sm font-serif-heading text-[#1C1C1C] font-semibold">{nextProject.title}</p>
             </div>
-            <ArrowRight className="w-5 h-5 text-[#C8A96B] group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="w-5 h-5 text-[#B81D24] group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
       </section>
