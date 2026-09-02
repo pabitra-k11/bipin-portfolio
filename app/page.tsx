@@ -26,7 +26,7 @@ export default function HomePage() {
               <span className="text-xs uppercase tracking-widest text-[#B81D24] font-semibold">
                 Portfolio Showcase
               </span>
-              <h2 className="text-4xl md:text-6xl font-serif-heading text-[#1C1C1C] tracking-tight">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-syne uppercase tracking-widest text-[#1C1C1C]">
                 Selected Work
               </h2>
               <p className="text-sm md:text-base text-[#66625B] font-light max-w-xl">
@@ -56,6 +56,7 @@ export default function HomePage() {
       <AboutPreview />
 
       {/* Services Preview Section */}
+      {/* 
       <section className="py-24 bg-[#F3EFE6] border-t border-[#E5DFD3] relative">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <ScrollReveal className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
@@ -81,7 +82,6 @@ export default function HomePage() {
             </Link>
           </ScrollReveal>
 
-          {/* 6 Services Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.slice(0, 6).map((service, idx) => (
               <ScrollReveal key={service.id} delay={idx * 0.1}>
@@ -91,15 +91,16 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      */}
 
       {/* Process Section */}
-      <ProcessSection />
+      {/* <ProcessSection /> */}
 
       {/* Testimonials Section */}
-      <TestimonialCarousel />
+      {/* <TestimonialCarousel /> */}
 
       {/* Social Showcase Section */}
-      <SocialShowcase />
+      {/* <SocialShowcase /> */}
 
       {/* Final CTA Banner */}
       <FinalCTA />

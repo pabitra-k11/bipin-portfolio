@@ -75,6 +75,10 @@
   font-family: var(--font-serif), "Cormorant Garamond", "Playfair Display", Georgia, serif;
 }
 
+.font-syne {
+  font-family: var(--font-syne), "Syne", sans-serif;
+}
+
 .text-gold {
   color: #B81D24;
 }

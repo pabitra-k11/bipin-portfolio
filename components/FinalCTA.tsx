@@ -3,10 +3,12 @@ import { ArrowUpRight, Sparkles } from "lucide-react";
 import { ScrollReveal } from "./ScrollReveal";
 
 export function FinalCTA() {
+  return null;
+  /*
   return (
     <section className="relative py-32 bg-[#F3EFE6] border-t border-[#E5DFD3] overflow-hidden flex items-center justify-center">
       
-      {/* Background Image Layer with Cinematic Overlay */}
+      {/* Background Image Layer with Cinematic Overlay *\/}
       <div className="absolute inset-0 z-0 opacity-20 mix-blend-luminosity">
         <div
           className="w-full h-full bg-cover bg-center filter brightness-50 contrast-125"
@@ -52,4 +54,5 @@ export function FinalCTA() {
       </div>
     </section>
   );
+  */
 }

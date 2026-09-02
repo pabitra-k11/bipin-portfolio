@@ -149,6 +149,7 @@ export default function AboutPage() {
       </section>
 
       {/* Why Work With Me Section */}
+      {/* 
       <section className="py-24 bg-[#F3EFE6] border-t border-[#E5DFD3]">
         <div className="max-w-7xl mx-auto px-6 md:px-12">
           <ScrollReveal className="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -178,6 +179,7 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      */}
 
       {/* Software & Tools Section */}
       <section className="py-24 bg-[#FAF8F5] border-t border-[#E5DFD3]">
@@ -213,7 +215,7 @@ export default function AboutPage() {
       </section>
 
       {/* Final CTA */}
-      <FinalCTA />
+      {/* <FinalCTA /> */}
     </div>
   );
 }

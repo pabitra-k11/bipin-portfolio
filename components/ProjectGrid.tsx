@@ -5,6 +5,7 @@ import { projects, Project } from "@/data/projects";
 import { ProjectCard } from "./ProjectCard";
 import { VideoPlayerModal } from "./VideoPlayerModal";
 import { motion, AnimatePresence } from "framer-motion";
+import { ArrowLeft } from "lucide-react";
 
 const categories = ["All", "Weddings", "Reels", "Short Films", "Brand", "Events"] as const;
 
@@ -17,49 +18,65 @@ export function ProjectGrid({ limit, showFilters = true }: ProjectGridProps) {
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
   const [activeVideo, setActiveVideo] = useState<{ url: string; title: string } | null>(null);
 
-  const filteredProjects = projects.filter((project) => {
-    if (selectedCategory === "All") return true;
-    return project.category === selectedCategory;
-  });
+  // When in 'All' view, get one representative project per category
+  const representativeProjects = categories
+    .filter(c => c !== "All")
+    .map(c => projects.find(p => p.category === c))
+    .filter((p): p is Project => p !== undefined);
 
-  const displayedProjects = limit ? filteredProjects.slice(0, limit) : filteredProjects;
+  const displayedProjects = selectedCategory === "All" 
+    ? representativeProjects 
+    : projects.filter(p => p.category === selectedCategory);
+
+  const handleCardClick = (project: Project, e?: React.MouseEvent) => {
+    if (selectedCategory === "All") {
+      if (e) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+      setSelectedCategory(project.category);
+    } else {
+      setActiveVideo({ url: project.videoUrl, title: project.title });
+    }
+  };
 
   return (
-    <div className="w-full space-y-12">
-      {/* Category Filter Tabs */}
-      {showFilters && (
-        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-4">
-          {categories.map((cat) => {
-            const isActive = selectedCategory === cat;
-            return (
-              <button
-                key={cat}
-                onClick={() => setSelectedCategory(cat)}
-                className={`relative px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 ${
-                  isActive
-                    ? "bg-[#B81D24] text-white shadow-md shadow-[#B81D24]/10"
-                    : "bg-white text-[#66625B] border border-[#E5DFD3] hover:border-[#B81D24] hover:text-[#B81D24]"
-                }`}
-              >
-                {cat}
-              </button>
-            );
-          })}
-        </div>
-      )}
+    <div className="w-full space-y-8">
+      {/* Back Button when category is selected */}
+      <AnimatePresence>
+        {selectedCategory !== "All" && (
+          <motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -10 }}
+            className="flex justify-start mb-8"
+          >
+            <button
+              onClick={() => setSelectedCategory("All")}
+              className="inline-flex items-center space-x-2 text-sm font-semibold uppercase tracking-wider text-[#66625B] hover:text-[#B81D24] transition-colors"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              <span>Back to All Categories</span>
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
-      {/* Grid List */}
+      {/* Masonry Grid List */}
       <motion.div
         layout
-        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+        className="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8"
       >
         <AnimatePresence mode="popLayout">
-          {displayedProjects.map((project) => (
-            <ProjectCard
-              key={project.id}
-              project={project}
-              onPlayVideo={(url, title) => setActiveVideo({ url, title })}
-            />
+          {displayedProjects.map((project, idx) => (
+            <div key={project.id} className="break-inside-avoid">
+              <ProjectCard
+                project={project}
+                onPlayVideo={() => handleCardClick(project)}
+                isFilterMode={selectedCategory === "All"}
+                index={idx}
+              />
+            </div>
           ))}
         </AnimatePresence>
       </motion.div>
